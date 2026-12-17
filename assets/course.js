@@ -70,15 +70,15 @@ try{
 (() => {
   if (!document.querySelector('script[data-olv-english-videos]')) {
     const script = document.createElement('script');
-    script.src = '/igcseislamiyat/video-library/student-videos.js?v=c0271568a9';
+    script.src = '/igcseislamiyat/video-library/student-videos.js?v=db8acdd371';
     script.dataset.olvEnglishVideos = 'true';
     document.head.append(script);
   }
   for (const nav of document.querySelectorAll('.course-nav')) {
-    continue;   // this subject has no video lessons yet
+    if (nav.querySelector('[data-video-lessons]')) continue;
     const link = document.createElement('a');
     link.className = 'nav-primary'; link.dataset.videoLessons = '';
-    link.href = '/igcseislamiyat/video-library/'; link.textContent = 'Video Lessons';
+    link.href = '/igcseislamiyat/video-library/lessons.html'; link.textContent = 'Video Lessons';
     nav.insertBefore(link, nav.querySelector('.nav-dropdown'));
   }
 })();
