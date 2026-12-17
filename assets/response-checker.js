@@ -1,5 +1,5 @@
-import { CHECKER_VERSION, cleanAnswer, evaluateChoice, currentAttempt, mergeAttempt } from './response-checker-core.mjs?v=c20ba3a985';
-import { checkWrittenAnswer } from './written-response-core.mjs?v=c20ba3a985';
+import { CHECKER_VERSION, cleanAnswer, evaluateChoice, currentAttempt, mergeAttempt } from './response-checker-core.mjs?v=955ca6f658';
+import { checkWrittenAnswer } from './written-response-core.mjs?v=955ca6f658';
 
 const storageKey = 'igcseislamiyat-practice-results-v1';
 const markingApi = '/igcseislamiyat/';
