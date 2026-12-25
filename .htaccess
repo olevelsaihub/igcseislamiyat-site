@@ -27,7 +27,7 @@ RewriteRule \.php$ - [F,END]
     # END OLEVELS CRAWLER HEADERS
     Header always set X-Content-Type-Options "nosniff"
     # HTML must never be held by Cloudflare or the browser, so a new deploy shows at once.
-    <FilesMatch "\.html?$">
+    <FilesMatch "\.(html?|json)$">
         Header always set Cache-Control "no-cache, no-store, must-revalidate, max-age=0"
         Header always set CDN-Cache-Control "no-store"
         Header always set Cloudflare-CDN-Cache-Control "no-store"
